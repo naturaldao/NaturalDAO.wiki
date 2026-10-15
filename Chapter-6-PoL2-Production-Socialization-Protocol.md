@@ -86,4 +86,4 @@ This Protocol is not merely a set of production rules, but also an ethical compo
 
 
 ---
-<sub>Synced automatically from [`PoLEn/6.  PoL2 Production Socialization Protocol.md`](https://github.com/naturaldao/NaturalDAO/blob/main/PoLEn/6.%20%20PoL2%20Production%20Socialization%20Protocol.md). Please edit the source in the main repository; edits made here will be overwritten.</sub>
+<sub>Synced automatically from [`PoLEn/6. PoL2 Production Socialization Protocol.md`](https://github.com/naturaldao/NaturalDAO/blob/main/PoLEn/6.%20PoL2%20Production%20Socialization%20Protocol.md). Please edit the source in the main repository; edits made here will be overwritten.</sub>

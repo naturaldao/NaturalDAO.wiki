@@ -156,4 +156,4 @@ PAI-人类协同对齐机制：
 
 
 ---
-<sub>本页自动同步自主仓库 [`PoL/4. PoL之伦理对齐协议.md`](https://github.com/naturaldao/NaturalDAO/blob/main/PoL/4.%20PoL%E4%B9%8B%E4%BC%A6%E7%90%86%E5%AF%B9%E9%BD%90%E5%8D%8F%E8%AE%AE.md)。请在主仓库修改，Wiki 上的直接编辑会被覆盖。</sub>
+<sub>本页自动同步自主仓库 [`PoL/4. PoL2之伦理对齐协议.md`](https://github.com/naturaldao/NaturalDAO/blob/main/PoL/4.%20PoL2%E4%B9%8B%E4%BC%A6%E7%90%86%E5%AF%B9%E9%BD%90%E5%8D%8F%E8%AE%AE.md)。请在主仓库修改，Wiki 上的直接编辑会被覆盖。</sub>

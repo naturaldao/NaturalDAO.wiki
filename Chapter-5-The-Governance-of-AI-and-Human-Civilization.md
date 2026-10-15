@@ -174,6 +174,18 @@ What we face is not merely a technical problem, but an ethical choice. If we do 
 
 AI is the mirror of human wisdom: it reflects our best qualities while also ruthlessly exposing our worst. Humanity used Proof of Hate2 to construct the old civilization; now, we must use Proof of Love2 to inaugurate PoL2 Civilization. The starting point of this transformation is the fundamental governance of AI itself. The choice is in our hands.
 
+## 5.7 Summary
+
+Governing AI with the consensus of Proof of Love2 is, in effect, initiating the governance of human civilization:
+
+- The governance layer of Proof of Love2 is undertaken by an Agent System named NaturalDAO.
+
+- Proof of Love2's governance of large language models requires an initialization operation using this theory. You may also call it a cold start. Thereafter, the maintenance and expansion of Proof of Love2 will be entirely entrusted to the large language model(s) under its governance (which may be multiple) as well as NaturalDAO, working collaboratively.
+
+- NaturalDAO will continue to build all the intelligent applications required by human civilization with Proof of Love2 as its governance consensus, and will gradually take on all production tasks of human civilization.
+
+- Governance of humans.
+
 
 ---
 <sub>Synced automatically from [`PoLEn/5. The Governance of AI and Human Civilization.md`](https://github.com/naturaldao/NaturalDAO/blob/main/PoLEn/5.%20The%20Governance%20of%20AI%20and%20Human%20Civilization.md). Please edit the source in the main repository; edits made here will be overwritten.</sub>
